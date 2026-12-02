@@ -1,0 +1,22 @@
+{
+  "raw_train_rows": 1462,
+  "raw_test_rows": 114,
+  "training_rows": 1313,
+  "validation_rows": 120,
+  "test_rows": 114,
+  "selected_reference": "random_forest",
+  "selected_test_metrics": {
+    "MAE": 1.3100131270517685,
+    "RMSE": 1.6722065060020848,
+    "R2": 0.9302599616632622
+  },
+  "persistence_MAE": 1.3136235062381887,
+  "best_k": 3,
+  "anomaly_flags": 27,
+  "autoviml_completed": [
+    "linear",
+    "random_forest",
+    "xgboost"
+  ],
+  "forecast_protocol": "rolling one-day-ahead, fixed model weights"
+}

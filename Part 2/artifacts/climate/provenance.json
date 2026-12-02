@@ -1,0 +1,9 @@
+{
+  "provider": "openai",
+  "model": "gpt-4.1-mini",
+  "seed": 255,
+  "framework_version": "0.0.0.9017",
+  "source_sha256": "436002a3aef6647ae343e440b67b61d04e380bad3c60284e2cdc660d91514977",
+  "source_rows": 1462,
+  "agent_rows": 1462
+}

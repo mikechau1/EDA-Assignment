@@ -1,0 +1,20 @@
+{
+  "raw_rows": 48895,
+  "clean_rows": 48884,
+  "training_rows": 5000,
+  "validation_rows": 10064,
+  "test_rows": 9587,
+  "selected_reference": "hist_boost_log_target",
+  "selected_test_metrics": {
+    "MAE": 60.73768951851246,
+    "RMSE": 227.17548020391476,
+    "R2": 0.0968583997239506
+  },
+  "best_k": 3,
+  "anomaly_flags": 100,
+  "autoviml_completed": [
+    "linear",
+    "random_forest",
+    "xgboost"
+  ]
+}

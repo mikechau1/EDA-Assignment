@@ -1,0 +1,15 @@
+{
+  "estimator": "LinearSVR(C=37.74389363349652, epsilon=0.4941474522409759, max_iter=4000,\n          random_state=99, tol=0.001)",
+  "params": {
+    "C": 37.74389363349652,
+    "dual": "auto",
+    "epsilon": 0.4941474522409759,
+    "fit_intercept": true,
+    "intercept_scaling": 1.0,
+    "loss": "epsilon_insensitive",
+    "max_iter": 4000,
+    "random_state": 99,
+    "tol": 0.001,
+    "verbose": 0
+  }
+}

@@ -1,0 +1,14 @@
+# Install in a SEPARATE Python 3.12 virtual environment.
+# Exact official upstream source snapshot inspected during preparation.
+ai-data-science-team @ git+https://github.com/business-science/ai-data-science-team.git@4ffeb7f38178aa250917f29b01355f8b89ba809e
+langchain-openai>=1.0,<2
+langchain-ollama>=1.0,<2
+missingno==0.5.2
+sweetviz==2.3.3
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.9.4
+seaborn==0.13.2
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0

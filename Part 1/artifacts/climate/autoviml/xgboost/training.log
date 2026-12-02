@@ -1,0 +1,101 @@
+##############  D A T A   S E T  A N A L Y S I S  #######################
+Training Set Shape = (1313, 13)
+    Training Set Memory Usage = 0.13 MB
+Test Set Shape = (234, 12)
+    Test Set Memory Usage = 0.02 MB
+Single_Label Target: ['meantemp']
+
+################ Regression VISUALIZATION Started #####################
+No shuffling of data set before training...
+    Using RandomizedSearchCV for Hyper Parameter Tuning. This is 3X faster than GridSearchCV...
+#######################################################################################
+######################## C L A S S I F Y I N G  V A R I A B L E S  ####################
+#######################################################################################
+Classifying variables in data set...
+    12 Predictors classified...
+    No variables removed since no ID or low-information variables found in data set
+##############################################################################
+######     D A T A    P R E P A R A T I O N   AND C L E A N I N G     ########
+##############################################################################
+No Missing Values in train data set
+    Test data has no missing values. Continuing...
+    Completed Label Encoding and Filling of Missing Values for Train and Test Data
+Regression problem: hyperparameters are being optimized for mae
+#######################################################################################
+#####  SULOV:  Searching for Uncorrelated List Of Variables in 12 features ############
+#######################################################################################
+    there are no null values in dataset...
+    Removing (10) highly correlated variables:
+    ['f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f8', 'f10', 'f14', 'f16']
+    Following (2) vars selected: ['f12', 'f0']
+Splitting selected features into float and categorical (integer) variables:
+    (2) float variables ...
+    (0) categorical vars...
+###############################################################################
+#######     F E A T U R E   S E L E C T I O N    BY   X G B O O S T    ########
+###############################################################################
+Current number of predictors = 2 
+    Finding Important Features using Boosted Trees algorithm...
+        using 2 variables...
+Found 2 important features
+    Performing limited feature engineering for binning, add_poly and KMeans_Featurizer flags  ...
+    Train CV Split completed with TRAIN rows =  1050 , CV rows =  263
+    Binning_Flag set to False or there are no float vars in data set to be binned
+    KMeans_Featurizer set to False or there are no float variables in data
+Performing MinMax scaling of train and validation data
+#################################################################################
+######## XGBoost    M O D E L   T R A I N I N G   ##########
+#################################################################################
+Rows in Train data set = 1050
+  Features in Train data set = 2
+    Rows in held-out data set = 263
+     Handling Imbalanced flag...
+Finding Best Model and Hyper Parameters for XGBoost model...
+    CPU Count = 16 in this device
+Using XGBoost Model, Estimated Training time = 0.003 mins
+    Actual training time (in seconds): 12
+###########  Single_Label  M O D E L   R E S U L T S #################
+5-fold Cross Validation rmse Score = 1.8186
+    Best Parameters for Model = {'gamma': 30, 'learning_rate': 0.2922691159591616, 'max_depth': 3, 'n_estimators': 121}
+########################################################
+XGBoost Model Prediction Results on Held Out CV Data Set:
+Regression Plots completed in 0.016 seconds
+    MAE = 1.4948
+    MAPE = 6% (MAPE will be very high when zeros in actuals)
+    RMSE = 1.9144
+    Normalized MAE (as % std dev of Actuals) = 22%
+    Normalized RMSE (% of Std Dev of Actuals) = 28%
+################# E N S E M B L E  M O D E L  ##################
+Time taken = 0 seconds
+Based on trying multiple models, Best type of algorithm for this data set is LassoLarsCV
+    Displaying results of weighted average ensemble of 5 regressors
+#############################################################################
+Regression Plots completed in 0.015 seconds
+    MAE = 1.3586
+    MAPE = 5% (MAPE will be very high when zeros in actuals)
+    RMSE = 1.7720
+    Normalized MAE (as % std dev of Actuals) = 20%
+    Normalized RMSE (% of Std Dev of Actuals) = 26%
+After multiple models, Ensemble Model Results:
+    RMSE Score = 1.77201
+#############################################################################
+Ensembling Models is better than Single Model for this data set.
+    Time taken for this Target (in seconds) = 12
+    Binning_Flag set to False or there are no float vars in data set to be binned
+Performing MinMax scaling of train and test data...
+###########################################################################
+#####   F I N A L I Z I N G   M O D E L   O N    F U L L   T R A I N  #####
+###########################################################################
+     Actual Training time taken in seconds = 0
+Training of models completed. Now starting predictions on test data...
+    Calculating weighted average ensemble of 5 regressors
+Completed Ensemble predictions on held out data
+    Plotting Feature Importances to explain the output of model
+############### P R E D I C T I O N  O N  T E S T   C O M P L E T E D  #################
+    Time taken thus far (in seconds) = 12
+Writing Output files to disk...
+    Saving predictions to .\meantemp\meantemp_Regression_test_modified.csv
+    Saving predictions to .\meantemp\meantemp_Regression_submission.csv
+    Saving predictions to .\meantemp\meantemp_Regression_train_modified.csv
+###############  C O M P L E T E D  ################
+Time Taken in mins = 0.2 for the Entire Process

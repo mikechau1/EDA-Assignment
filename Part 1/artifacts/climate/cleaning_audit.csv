@@ -1,0 +1,16 @@
+source,rule,affected
+published_train,unparseable dates dropped,0
+published_train,duplicate dates aggregated,0
+published_train,missing calendar days inserted,0
+published_train,invalid meantemp set missing,0
+published_train,invalid humidity set missing,0
+published_train,invalid wind_speed set missing,0
+published_train,invalid meanpressure set missing,7
+published_test,unparseable dates dropped,0
+published_test,duplicate dates aggregated,0
+published_test,missing calendar days inserted,0
+published_test,invalid meantemp set missing,0
+published_test,invalid humidity set missing,0
+published_test,invalid wind_speed set missing,0
+published_test,invalid meanpressure set missing,1
+boundary,overlap assigned to test,1

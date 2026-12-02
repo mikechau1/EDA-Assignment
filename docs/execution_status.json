@@ -1,0 +1,20 @@
+[
+  {
+    "notebook": "Part 1/01_airbnb_tabular.ipynb",
+    "status": "executed_without_cell_errors",
+    "seconds": 138.06,
+    "utc": "2026-12-02T02:26:19.803523+00:00"
+  },
+  {
+    "notebook": "Part 1/02_climate_timeseries.ipynb",
+    "status": "executed_without_cell_errors",
+    "seconds": 79.88,
+    "utc": "2026-12-02T02:27:39.714620+00:00"
+  },
+  {
+    "notebook": "Part 2/03_agentic_eda.ipynb",
+    "status": "executed_without_cell_errors",
+    "seconds": 46.91,
+    "utc": "2026-12-02T02:42:25.380300+00:00"
+  }
+]

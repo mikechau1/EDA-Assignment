@@ -1,0 +1,10 @@
+Investigate the supplied sample of original 2019 NYC Airbnb listings.
+Use explain_data, describe_dataset and visualize_missing to inspect the actual data.
+Report observed sample size, types, ranges, skew and missingness; inspect advertised
+price, minimum nights, reviews, room type and neighborhood groups. Distinguish missing
+reviews for zero-review listings from other missingness. Propose cleaning rules,
+imputation and useful plots, but do not alter the source data. Identify possible
+anomalies without asserting expensive listings are errors. Discuss advertised price
+versus realized revenue and host-grouped evaluation. Cite the tool evidence for every
+numeric statement. Clearly state sampling limits and distinguish findings from advice.
+Do not run web servers or call generate_dtale_report. Do not invent plot results.

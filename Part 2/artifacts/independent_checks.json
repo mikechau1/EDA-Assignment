@@ -1,0 +1,9 @@
+{
+  "airbnb_full_rows": 48895,
+  "airbnb_nonpositive_price": 11,
+  "airbnb_missing_review_rate": 10052,
+  "airbnb_zero_reviews": 10052,
+  "climate_historical_rows": 1462,
+  "climate_pressure_outside_screen": 7,
+  "climate_duplicate_dates": 0
+}

@@ -1,0 +1,10 @@
+Explore this original historical Delhi daily climate dataset with
+explain_data, describe_dataset and visualize_missing. Inspect date coverage, types,
+duplicates, missingness and numeric ranges; explicitly report suspicious pressure
+extremes and distinguish invalid values from seasonal extremes. Propose time-series
+visualizations, calendar integrity checks and safe imputation. Explain that next-day
+temperature prediction requires shifted lags and shifted rolling windows, chronological
+validation and a persistence baseline. Do not use current-day weather as predictors.
+Do not alter the source or invent calculated seasonality/autocorrelation statistics.
+Cite tool evidence for numeric statements. Do not start web servers or call
+generate_dtale_report. Distinguish observations, hypotheses and recommendations.

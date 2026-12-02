@@ -1,0 +1,17 @@
+[
+  {
+    "family": "linear",
+    "status": "completed",
+    "n_features": 18
+  },
+  {
+    "family": "random_forest",
+    "status": "completed",
+    "n_features": 18
+  },
+  {
+    "family": "xgboost",
+    "status": "completed",
+    "n_features": 18
+  }
+]

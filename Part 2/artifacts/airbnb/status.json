@@ -1,0 +1,12 @@
+{
+  "dataset": "airbnb",
+  "status": "completed",
+  "model": "gpt-4.1-mini",
+  "agent_rows": 3000,
+  "tool_plots": [
+    "visualize_missing_matrix_plot.png",
+    "visualize_missing_bar_plot.png",
+    "visualize_missing_heatmap_plot.png"
+  ],
+  "message_source": "response.messages (upstream state-schema compatibility fallback)"
+}

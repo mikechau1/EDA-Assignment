@@ -1,0 +1,195 @@
+{
+  "technical_checks_passed": true,
+  "checks": [
+    {
+      "check": "01_airbnb_tabular.ipynb: every code cell executed without errors",
+      "passed": true
+    },
+    {
+      "check": "01_airbnb_tabular.ipynb: contains observed outputs",
+      "passed": true
+    },
+    {
+      "check": "02_climate_timeseries.ipynb: every code cell executed without errors",
+      "passed": true
+    },
+    {
+      "check": "02_climate_timeseries.ipynb: contains observed outputs",
+      "passed": true
+    },
+    {
+      "check": "03_agentic_eda.ipynb: every code cell executed without errors",
+      "passed": true
+    },
+    {
+      "check": "03_agentic_eda.ipynb: contains observed outputs",
+      "passed": true
+    },
+    {
+      "check": "All delivered Python/code cells parse",
+      "passed": true
+    },
+    {
+      "check": "Airbnb listing IDs are unique across splits",
+      "passed": true
+    },
+    {
+      "check": "Airbnb host IDs never cross splits",
+      "passed": true
+    },
+    {
+      "check": "Climate date splits are strictly chronological",
+      "passed": true
+    },
+    {
+      "check": "Climate dates never cross splits",
+      "passed": true
+    },
+    {
+      "check": "Climate lag-1 equals actual previous-day temperature",
+      "passed": true
+    },
+    {
+      "check": "Climate rolling mean excludes current-day target",
+      "passed": true
+    },
+    {
+      "check": "airbnb: every valid test row has a prediction",
+      "passed": true
+    },
+    {
+      "check": "airbnb: finite MAE/RMSE/R2",
+      "passed": true
+    },
+    {
+      "check": "airbnb: reference selected by validation MAE",
+      "passed": true
+    },
+    {
+      "check": "airbnb: three real AutoViML families completed",
+      "passed": true,
+      "detail": [
+        {
+          "family": "linear",
+          "status": "completed",
+          "n_features": 18
+        },
+        {
+          "family": "random_forest",
+          "status": "completed",
+          "n_features": 18
+        },
+        {
+          "family": "xgboost",
+          "status": "completed",
+          "n_features": 18
+        }
+      ]
+    },
+    {
+      "check": "airbnb/linear: prediction count matches validation+test",
+      "passed": true
+    },
+    {
+      "check": "airbnb/random_forest: prediction count matches validation+test",
+      "passed": true
+    },
+    {
+      "check": "airbnb/xgboost: prediction count matches validation+test",
+      "passed": true
+    },
+    {
+      "check": "airbnb: anomaly evidence limited to training",
+      "passed": true
+    },
+    {
+      "check": "airbnb: raw EDA and final diagnostics rendered",
+      "passed": true
+    },
+    {
+      "check": "climate: every valid test row has a prediction",
+      "passed": true
+    },
+    {
+      "check": "climate: finite MAE/RMSE/R2",
+      "passed": true
+    },
+    {
+      "check": "climate: reference selected by validation MAE",
+      "passed": true
+    },
+    {
+      "check": "climate: three real AutoViML families completed",
+      "passed": true,
+      "detail": [
+        {
+          "family": "linear",
+          "status": "completed",
+          "n_features": 2
+        },
+        {
+          "family": "random_forest",
+          "status": "completed",
+          "n_features": 2
+        },
+        {
+          "family": "xgboost",
+          "status": "completed",
+          "n_features": 2
+        }
+      ]
+    },
+    {
+      "check": "climate/linear: prediction count matches validation+test",
+      "passed": true
+    },
+    {
+      "check": "climate/random_forest: prediction count matches validation+test",
+      "passed": true
+    },
+    {
+      "check": "climate/xgboost: prediction count matches validation+test",
+      "passed": true
+    },
+    {
+      "check": "climate: anomaly evidence limited to training",
+      "passed": true
+    },
+    {
+      "check": "climate: raw EDA and final diagnostics rendered",
+      "passed": true
+    },
+    {
+      "check": "Source integrity: AB_NYC_2019.csv",
+      "passed": true
+    },
+    {
+      "check": "Source integrity: DailyDelhiClimateTrain.csv",
+      "passed": true
+    },
+    {
+      "check": "Source integrity: DailyDelhiClimateTest.csv",
+      "passed": true
+    },
+    {
+      "check": "Bundle excludes local recording scripts, videos and secrets",
+      "passed": true
+    },
+    {
+      "check": "No apparent API secrets in delivered text",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "airbnb: genuine agent evidence exists",
+      "passed": true
+    },
+    {
+      "check": "climate: genuine agent evidence exists",
+      "passed": true
+    }
+  ],
+  "genuine_agent_eda_complete": true,
+  "analysis_submission_complete": true,
+  "publishing": "Repository: https://github.com/mikechau1/EDA-Assignment. Student will record/upload videos; YouTube links pending."
+}

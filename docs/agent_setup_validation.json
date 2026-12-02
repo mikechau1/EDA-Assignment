@@ -1,0 +1,13 @@
+{
+  "framework_import": "passed",
+  "framework_version": "0.0.0.9017",
+  "official_tools_smoke_check": "passed",
+  "readiness": {
+    "provider": "openai",
+    "provider_configured": false,
+    "framework_installed": true,
+    "model": "gpt-4.1-mini"
+  },
+  "genuine_agent_analysis": "not_executed_by_this_check",
+  "note": "This calls official tool functions directly to validate dependencies. It is not an LLM agent run."
+}

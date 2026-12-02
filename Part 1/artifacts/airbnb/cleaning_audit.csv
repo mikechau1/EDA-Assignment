@@ -1,0 +1,11 @@
+rule,affected
+exact/key duplicates,0
+invalid or nonpositive price excluded,11
+invalid latitude set missing,0
+invalid longitude set missing,0
+invalid availability_365 set missing,0
+invalid minimum_nights set missing,0
+invalid number_of_reviews set missing,0
+invalid reviews_per_month set missing,0
+invalid calculated_host_listings_count set missing,0
+structural zero review rate,10051
